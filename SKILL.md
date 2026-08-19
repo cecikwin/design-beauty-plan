@@ -1,6 +1,6 @@
 ---
 name: design-beauty-plan
-description: 变美、面诊与面部设计方案：根据用户上传的原相机正面、半侧面、侧面及素颜或妆后照片，进行面部分析并输出自然、分层、可执行的个性化方案。当用户提到变美、面诊、面部分析、面部设计、颜值提升、脸型、五官、侧脸、妆容、发型、医美咨询准备，或请求 personalized beauty plan、facial aesthetic review、makeover recommendations、profile analysis 时使用。支持照片质量检查、妆发优化、非侵入改善计划、专业面诊准备、视觉模拟和完整报告；标注不确定性、保留本人辨识度，不做医疗诊断或效果承诺。
+description: 变美、面诊、医美/微整咨询、面部与形象设计：基于正面、半侧面、侧面、素颜或妆后照片，分析脸型、五官、轮廓、侧脸、妆容、发型、护肤与皮肤观感，输出颜值提升、自然变美、妆发建议、面诊准备、改善顺序、视觉模拟或完整报告。适用于照片面诊、beauty plan、facial/profile analysis；不做医疗诊断或效果承诺。
 ---
 
 # Design a Personalized Beauty Plan

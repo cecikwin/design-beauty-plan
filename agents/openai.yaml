@@ -1,4 +1,4 @@
 interface:
   display_name: "个性化变美方案"
-  short_description: "变美、面诊和面部设计：基于多角度照片生成安全、分层、可执行方案"
+  short_description: "变美面诊、医美微整咨询、脸型五官侧脸、妆发护肤与视觉模拟"
   default_prompt: "使用 $design-beauty-plan 分析我上传的多角度照片，生成个性化变美方案和面诊准备建议。"
