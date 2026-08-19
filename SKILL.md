@@ -1,6 +1,6 @@
 ---
 name: design-beauty-plan
-description: Create personalized, goal-led beauty and appearance plans from user-provided original-camera photos across front, three-quarter, and profile angles, with or without makeup. Use for facial-aesthetic observations, natural makeup or hair optimization, prioritized non-invasive improvement plans, cautious professional-consultation maps, before/after-style visual simulations, or polished beauty-analysis reports. Validate photo quality, distinguish observations from uncertainty, preserve identity, and avoid diagnosis or guaranteed outcomes.
+description: 变美、面诊与面部设计方案：根据用户上传的原相机正面、半侧面、侧面及素颜或妆后照片，进行面部分析并输出自然、分层、可执行的个性化方案。当用户提到变美、面诊、面部分析、面部设计、颜值提升、脸型、五官、侧脸、妆容、发型、医美咨询准备，或请求 personalized beauty plan、facial aesthetic review、makeover recommendations、profile analysis 时使用。支持照片质量检查、妆发优化、非侵入改善计划、专业面诊准备、视觉模拟和完整报告；标注不确定性、保留本人辨识度，不做医疗诊断或效果承诺。
 ---
 
 # Design a Personalized Beauty Plan

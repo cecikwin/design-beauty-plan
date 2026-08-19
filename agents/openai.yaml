@@ -1,4 +1,4 @@
 interface:
   display_name: "个性化变美方案"
-  short_description: "多角度照片分析，生成自然、安全、分层且可执行的个性化变美方案"
-  default_prompt: "使用 $design-beauty-plan 分析我上传的多角度照片，并按我的目标制定自然、分层的变美方案。"
+  short_description: "变美、面诊和面部设计：基于多角度照片生成安全、分层、可执行方案"
+  default_prompt: "使用 $design-beauty-plan 分析我上传的多角度照片，生成个性化变美方案和面诊准备建议。"
